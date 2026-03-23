@@ -28,6 +28,8 @@ We have a showcase of [examples](https://feature-sliced.github.io/documentation/
 - [`fsd-cruise`](https://github.com/s4ff0x/fsd-cruise) — Simple dependency visualization for Feature-Sliced Design based on dependency-cruiser
 - [`fsd-crawler`](https://github.com/falkomerr/fsd-crawler) — simple utility for visualization and analysis of slices and dependencies
 
+- [`claude-FSD-review`](https://github.com/sunmerrr/claude-FSD-review) — AI code review plugin for FSD projects (Claude Code, beta)
+
 ### IDE
 
 - [Feature-Sliced Design Helper](https://plugins.jetbrains.com/plugin/21638-feature-sliced-design-helper) — IntelliJ IDEA plugin that lets you quickly create layers, slices, and segments
