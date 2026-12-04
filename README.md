@@ -21,9 +21,11 @@ We have a showcase of [examples](https://feature-sliced.github.io/documentation/
 - [Steiger](https://github.com/feature-sliced/steiger) <sub>[official]</sub> — A universal architectural linter with full support for FSD
 - [@feature-sliced/eslint-config](https://github.com/feature-sliced/eslint-config) — Official ESLint config
 - [@conarti/eslint-plugin-feature-sliced](https://github.com/conarti/eslint-plugin-feature-sliced) — Community plugin for ESLint
+- [`eslint-plugin-fsaa`](https://github.com/Aramex86/eslint-plugin-fsaa) — Community ESLint rules for FSD layer boundaries and UI placement (FSAA)
 
 ### Tools
 
+- [`create-fsaa`](https://github.com/Aramex86/fsaa) — Scaffolding CLI and slice generators for FSD with Atomic Design UI rules (FSAA)
 - [`feature-sliced/cli`](https://github.com/feature-sliced/cli) <sub>[official]</sub> — Command-line generator for layers, slices, and segments
 - [`fsd-cruise`](https://github.com/s4ff0x/fsd-cruise) — Simple dependency visualization for Feature-Sliced Design based on dependency-cruiser
 - [`fsd-crawler`](https://github.com/falkomerr/fsd-crawler) — simple utility for visualization and analysis of slices and dependencies
