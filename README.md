@@ -70,6 +70,7 @@ We have a showcase of [examples](https://feature-sliced.github.io/documentation/
 
 ### Core-team
 
+- `RU` `ENG SUB` `2026` [(Стрим на канале Наташа говорит про IT) Как "готовить" FSD правильно. Воркшоп](https://www.youtube.com/watch?v=IvBrjno0L9A)
 - `RU` `2025` [(Podlodka React Crew) «В смысле не фича?» — FSD 2.1 с примерами и критикой"](https://youtu.be/11pT1JnJcMA)
 - `RU` `2024` [(Стрим на канале Евгения Паромова) Релиз FSD 2.1! Обсуждаем с кор-тимой FSD плюсы и минусы](https://youtu.be/d-lBLEvMla0)
 - `RU` `2024` [(Podlodka React Crew) Архитектурный линтер для Feature-Sliced Design и не только](https://youtu.be/SDX-ke3K3VQ)
